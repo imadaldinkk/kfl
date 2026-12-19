@@ -1,4 +1,4 @@
-const firebaseConfig = {
+window.FIREBASE_CONFIG = {
   apiKey: "AIzaSyCOg9ZfQw4AagcKbwLpsSde9F3Kp2laBYc",
   authDomain: "efootball-league-kfl.firebaseapp.com",
   projectId: "efootball-league-kfl",
